@@ -1,4 +1,4 @@
-You will find here the basis to install and configure an ODE Framework development environment.
+You will find here the basis to install and configure an Edifice Framework development environment.
 
 1.  [Install your dev environment with Docker](install-with-docker.md)
 
