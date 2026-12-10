@@ -419,9 +419,9 @@ brew install findutils
 
 It will install gxargs which runs exactly as GNU xargs.
 
-## 9. Ode User and bower user
+## 9. Nexus user and bower user
 
-- Add ODE User in the gradle.properties file
+- Add the Nexus user in the gradle.properties file
 - Create bower credentials file to your root folder (~/.bower_credentials) and add credentials info
 
 ## 10. Build.Gradle

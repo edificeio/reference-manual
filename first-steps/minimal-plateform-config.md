@@ -13,7 +13,7 @@ It should give you students/parents/teachers data + basic roles thru src/test/sc
     http://localhost:8090/admin
     
 ## Manually (admin v1 docs)
-In ODE platform, a structure is typically a school or a grouping of school. The user’s data loading process is designed around this notion of structure, because schools are the "master data" of user’s identity.
+In the Edifice platform, a structure is typically a school or a grouping of school. The user’s data loading process is designed around this notion of structure, because schools are the "master data" of user’s identity.
 
 -   Connect with the default super user : `tom.mate` / `password`
 
@@ -41,7 +41,7 @@ Fill the form as described in the screenshot below
 
 # Configure application roles
 
-In ODE platform, each application provides its set of precise permissions. You have to group the permissions into high level roles before granting user access.
+In the Edifice platform, each application provides its set of precise permissions. You have to group the permissions into high level roles before granting user access.
 
 -   Go to <http://localhost:8090/appregistry/admin-console>
 
